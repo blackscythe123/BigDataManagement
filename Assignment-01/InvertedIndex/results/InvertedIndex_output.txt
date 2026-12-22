@@ -1,0 +1,9 @@
+big	doc1.txt, doc2.txt
+data	doc1.txt, doc2.txt, doc3.txt
+hadoop	doc1.txt, doc3.txt
+hello	doc1.txt, doc2.txt
+is	doc1.txt, doc2.txt
+of	doc3.txt
+processes	doc3.txt
+useful	doc2.txt
+world	doc2.txt, doc3.txt

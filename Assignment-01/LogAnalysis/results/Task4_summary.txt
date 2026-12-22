@@ -1,0 +1,23 @@
+Task 4: Log File Analysis Pipeline
+
+1. Non-2XX HTTP responses:
+   Counts HTTP responses whose status codes are outside the 200-299 range.
+
+2. URL endpoint analysis:
+   Counts successful 2XX requests by endpoint. Query strings are removed.
+
+3. Monthly request analysis:
+   Counts all requests made during 2022, grouped by year and month.
+
+4. Hourly request analysis:
+   Counts all requests made during 2022, grouped by date and hour.
+
+Mapper input: Text log lines in Common Log Format.
+Mapper output: Composite analysis key and integer count.
+Combiner: SumReducer.
+Reducer output: Composite analysis key and total count.
+
+Input file: access.log
+HDFS input: /user/hdoop16/task4_input
+HDFS output: /user/hdoop16/task4_output
+Local output: results/LogAnalysis_output.txt

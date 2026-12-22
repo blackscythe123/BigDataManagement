@@ -1,0 +1,28 @@
+TASK 1: WORD COUNT ANALYSIS
+
+Objective:
+Count the frequency of each unique word in the input text.
+
+Input:
+Hello world hello hadoop
+Hadoop is big data
+Hello Hadoop
+
+Operations:
+1. Convert words to lowercase.
+2. Remove punctuation and special characters.
+3. Tokenize the text.
+4. Count word frequencies using Mapper and Reducer.
+5. Use a Combiner for local aggregation.
+
+Execution:
+Hadoop MapReduce job completed successfully.
+
+Results:
+big	1
+data	1
+hadoop	3
+hello	3
+is	1
+world	1
+ 

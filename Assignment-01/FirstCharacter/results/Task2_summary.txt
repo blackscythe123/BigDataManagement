@@ -1,0 +1,16 @@
+TASK 2: FIRST CHARACTER FREQUENCY ANALYSIS
+
+Objective:
+Count the frequency of the first character of each word.
+
+Operations:
+1. Read input text.
+2. Convert tokens to lowercase.
+3. Extract the first Unicode character of each token.
+4. Emit each character with a count of one.
+5. Use a Combiner for local aggregation.
+6. Reducer calculates total character frequencies.
+
+Special characters and digits are retained when they occur
+at the beginning of a token. Single-character words are supported.
+Empty tokens are ignored.

@@ -1,0 +1,22 @@
+TASK 3: INVERTED INDEX CONSTRUCTION
+
+Objective:
+Create an inverted index showing which documents contain each word.
+
+Operations:
+1. Read multiple text documents from HDFS.
+2. Convert words to lowercase.
+3. Remove punctuation and special characters.
+4. Extract words and associate them with document filenames.
+5. Group identical words.
+6. Remove duplicate document filenames using a TreeSet.
+7. Use a Combiner for local duplicate removal.
+8. Save the final inverted index.
+
+Input documents:
+doc1.txt
+doc2.txt
+doc3.txt
+
+Output:
+Each word is associated with the unique documents containing it.
