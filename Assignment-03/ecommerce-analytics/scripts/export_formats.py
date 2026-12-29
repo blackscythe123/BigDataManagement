@@ -23,7 +23,7 @@ def main():
     sc = spark.sparkContext
     sc.setLogLevel("ERROR")
 
-    base = "hdfs://localhost:9000/user/hdoop16/assignment3"
+    base = "hdfs://localhost:9000/user/hadoop_62/assignment3"
     input_path = f"{base}/input/online_retail.csv"
     formats_dir = f"{base}/formats"
 

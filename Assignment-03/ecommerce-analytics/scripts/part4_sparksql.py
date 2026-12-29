@@ -15,7 +15,7 @@ def main():
     )
     spark.sparkContext.setLogLevel("ERROR")
 
-    hdfs_path = "hdfs://localhost:9000/user/hdoop16/assignment3/input/online_retail.csv"
+    hdfs_path = "hdfs://localhost:9000/user/hadoop_62/assignment3/input/online_retail.csv"
     raw_df = (
         spark.read
         .option("header", "true")
@@ -150,7 +150,7 @@ def main():
     rank_df.show()
 
     # Save top-ranked SQL output to HDFS for Explorer proof
-    sql_out = "hdfs://localhost:9000/user/hdoop16/assignment3/output/sql_country_customer_rank"
+    sql_out = "hdfs://localhost:9000/user/hadoop_62/assignment3/output/sql_country_customer_rank"
     rank_df.coalesce(1).write.mode("overwrite").option("header", "true").csv(sql_out)
 
     # 10. Q9 - Second Temporary View: customer_summary_view + 2 Queries

@@ -42,7 +42,7 @@ def main():
     sc = spark.sparkContext
     sc.setLogLevel("ERROR")
 
-    hdfs_path = "hdfs://localhost:9000/user/hdoop16/assignment3/input/online_retail.csv"
+    hdfs_path = "hdfs://localhost:9000/user/hadoop_62/assignment3/input/online_retail.csv"
     raw_rdd = sc.textFile(hdfs_path, minPartitions=2)
 
     # 1. Partition exploration
@@ -126,7 +126,7 @@ def main():
     print(f"Without cache (2 actions): {t_no_cache:.4f}s")
     print(f"With cache    (2 actions): {t_with_cache:.4f}s")
 
-    out_path = "hdfs://localhost:9000/user/hdoop16/assignment3/output/rdd_country_revenue"
+    out_path = "hdfs://localhost:9000/user/hadoop_62/assignment3/output/rdd_country_revenue"
     country_rev.map(lambda kv: f"{kv[0]}\t{kv[1]:.2f}").coalesce(1).saveAsTextFile(out_path)
     print(f"Saved RDD country revenue output to {out_path}")
 

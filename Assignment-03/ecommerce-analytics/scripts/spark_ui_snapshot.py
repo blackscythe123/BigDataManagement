@@ -13,7 +13,7 @@ spark = (
 sc = spark.sparkContext
 sc.setLogLevel("ERROR")
 
-hdfs_path = "hdfs://localhost:9000/user/hdoop16/assignment3/input/online_retail.csv"
+hdfs_path = "hdfs://localhost:9000/user/hadoop_62/assignment3/input/online_retail.csv"
 
 # Job 1-2: RDD operations
 raw_rdd = sc.textFile(hdfs_path, minPartitions=2)

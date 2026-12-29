@@ -15,7 +15,7 @@ def main():
     )
     spark.sparkContext.setLogLevel("ERROR")
 
-    hdfs_path = "hdfs://localhost:9000/user/hdoop16/assignment3/input/online_retail.csv"
+    hdfs_path = "hdfs://localhost:9000/user/hadoop_62/assignment3/input/online_retail.csv"
 
     # 1. DataFrame Creation & Exploration
     retail_df = (
@@ -124,8 +124,8 @@ def main():
     joined_df.show(truncate=False)
 
     # 9. Write cleaned DataFrame to Parquet & CSV in HDFS, then read back and verify
-    parquet_path = "hdfs://localhost:9000/user/hdoop16/assignment3/output/cleaned_retail_parquet"
-    csv_path = "hdfs://localhost:9000/user/hdoop16/assignment3/output/cleaned_retail_csv"
+    parquet_path = "hdfs://localhost:9000/user/hadoop_62/assignment3/output/cleaned_retail_parquet"
+    csv_path = "hdfs://localhost:9000/user/hadoop_62/assignment3/output/cleaned_retail_csv"
     dedup_df.write.mode("overwrite").parquet(parquet_path)
     dedup_df.coalesce(1).write.mode("overwrite").option("header", "true").csv(csv_path)
 

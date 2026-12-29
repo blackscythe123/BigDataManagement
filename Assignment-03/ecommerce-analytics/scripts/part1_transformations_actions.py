@@ -21,7 +21,7 @@ def main():
     sc = spark.sparkContext
     sc.setLogLevel("ERROR")
 
-    hdfs_path = "hdfs://localhost:9000/user/hdoop16/assignment3/input/online_retail.csv"
+    hdfs_path = "hdfs://localhost:9000/user/hadoop_62/assignment3/input/online_retail.csv"
 
     # 2. Load data as RDD and separate header
     raw_rdd = sc.textFile(hdfs_path)
